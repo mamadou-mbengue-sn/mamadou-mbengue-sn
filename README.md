@@ -1,16 +1,22 @@
-## Hi there 👋
+# Mamadou Mbengue
+**Officier de police · Docteur en économie · Investigation numérique, OSINT & forensic**
 
-<!--
-**mamadou-mbengue-sn/mamadou-mbengue-sn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Lieutenant de la Police nationale du Sénégal, docteur en sciences économiques (UCAD).
+Je travaille à l'intersection de la cybercriminalité, du renseignement numérique
+et de l'économie des conflits en Afrique de l'Ouest.
 
-Here are some ideas to get you started:
+Ce profil rassemble mes travaux pratiques d'investigation numérique — analyses
+forensic, OSINT et traçage de flux financiers illicites — réalisés sur des jeux
+de données d'entraînement et des exercices publics (CTF).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+LinkedIn : https://www.linkedin.com/in/mamadou-mbengue-sn
+
+## Domaines
+- Investigation numérique & forensic (Autopsy, Volatility, FTK Imager)
+- OSINT & renseignement en source ouverte
+- Criminalité financière numérique : fraude, AML/KYC, traçage crypto
+- Contexte ouest-africain : broutage, Mobile Money
+
+## En cours (2026)
+- Programme d'entraînement forensic / OSINT / investigation
+- Certificat Cybercriminalité — ONUDC (plateforme SPARK)
